@@ -12,7 +12,7 @@
 
 ## 🔌Shortened Script
 ```lua
--- Made by Nikoleto | discord.gg/DsGCKtxxEN
+-- Made by codernikola | discord.gg/DsGCKtxxEN
 loadstring(game:HttpGet("https://raw.githubusercontent.com/codernikola/Duel-Warriors-Hub/refs/heads/main/DuelWarriorsHub.lua"))()
 ```
 <br/>
