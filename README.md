@@ -12,19 +12,7 @@
 
 ## 🔌Shortened Script
 ```lua
---[=[
-
-[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
-[[=======================================================================]]
-[[                       Made by Nikoleto Scripts                        ]]
-[[=======================================================================]]
-[[            ↓ Join the Discord for more scripts & updates ↓            ]]
-[[           >>>> discord.gg/PnRGjDztBu or dc.gg/nscriptS <<<<           ]]
-[[=======================================================================]]
-[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
-
-]=]
-
-loadstring(game:HttpGet("https://raw.githubusercontent.com/nikoladhima/Duel-Warriors-Hub/refs/heads/main/DuelWarriorsHub.lua"))()
+-- Made by Nikoleto | discord.gg/DsGCKtxxEN
+loadstring(game:HttpGet("https://raw.githubusercontent.com/codernikola/Duel-Warriors-Hub/refs/heads/main/DuelWarriorsHub.lua"))()
 ```
 <br/>
