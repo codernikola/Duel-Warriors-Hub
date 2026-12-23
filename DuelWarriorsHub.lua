@@ -8,8 +8,8 @@
     ██████████   ▒▒████████▒▒██████  █████       ▒▒███ ▒▒███     ▒▒████████ █████     █████     █████▒▒██████  █████     ██████     █████   █████ ▒▒████████ ████████
     ▒▒▒▒▒▒▒▒▒▒     ▒▒▒▒▒▒▒▒  ▒▒▒▒▒▒  ▒▒▒▒▒         ▒▒▒   ▒▒▒       ▒▒▒▒▒▒▒▒ ▒▒▒▒▒     ▒▒▒▒▒     ▒▒▒▒▒  ▒▒▒▒▒▒  ▒▒▒▒▒     ▒▒▒▒▒▒     ▒▒▒▒▒   ▒▒▒▒▒   ▒▒▒▒▒▒▒▒ ▒▒▒▒▒▒▒▒
 
-    -- Made by Nikoleto Scripts, if you encounter issues, open a ticket in the Discord server.
-    GitHub: https://github.com/nikoladhima
+    -- Made by codernikola, if you encounter issues, open a ticket in the Discord server.
+    GitHub: https://github.com/codernikola
     Discord: https://discord.gg/DsGCKtxxEN / @nikoleto._
 ]]
 
